@@ -185,6 +185,8 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Day trips guide site: Rabat, Marrakech, El Jadida and beyond from Casablanca, on one page](https://casablancaguidedtours.github.io/casablanca-day-trips-guide/)
 - [Rabat day-trip guide site: the capital in one private day from Casablanca](https://casablancaguidedtours.github.io/casablanca-rabat-day-trip-guide/)
 - [El Jadida day-trip guide site: the Portuguese cistern and ramparts in one private day from Casablanca](https://casablancaguidedtours.github.io/casablanca-el-jadida-day-trip-guide/)
+- [Essaouira day-trip guide site](https://casablancaguidedtours.github.io/casablanca-essaouira-day-trip-guide/)
+- [Volubilis and Meknes day-trip guide site](https://casablancaguidedtours.github.io/casablanca-volubilis-meknes-day-trip-guide/)
 
 ## Family Tours & Honeymoon (16 guides)
 
