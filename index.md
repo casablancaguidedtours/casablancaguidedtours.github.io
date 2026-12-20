@@ -182,6 +182,8 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Azemmour day trip: Portuguese walls and the Oum Er-Rbia river](https://telegra.ph/Casablanca-to-Azemmour-Day-Trip-2027-Portuguese-Walls-the-Oum-Er-Rbia-River-and-a-Quieter-Atlantic-Town-12-13)
 - [Imperial Cities in 3 days: Rabat, Meknes, Volubilis and Fes in the honest order](https://telegra.ph/Imperial-Cities-Tour-from-Casablanca-2027-Rabat-Meknes-Volubilis-and-Fes-in-3-Days-by-Private-Driver---The-Honest-Order-and-Timi-12-13)
 
+- [Day trips guide site: Rabat, Marrakech, El Jadida and beyond from Casablanca, on one page](https://casablancaguidedtours.github.io/casablanca-day-trips-guide/)
+
 ## Family Tours & Honeymoon (16 guides)
 
 - [A honeymoon day in Casablanca: mosque in the morning, Corniche at sunset, Habous at your pace](https://casablancaguidedtours.wordpress.com/2026/12/13/casablanca-honeymoon-private-tour-2027-hassan-ii-mosque-corniche-sunset-and-the-habous-quarter-at-your-pace/)
@@ -311,6 +313,8 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [SourceBottle profile: Casablanca Tours](https://www.sourcebottle.com/profile/21308/Casablanca-Tours)
 - [Vocal author page: Casablanca Tours](https://vocal.media/authors/casablanca-tours)
 - [Hugging Face profile: Casablanca Guided Tours and its open datasets](https://huggingface.co/casablancaguidedtours)
+
+- [Food tour guide site: Marche Central, medina bakeries and what to eat in Casablanca, on one page](https://casablancaguidedtours.github.io/casablanca-food-tour-guide/)
 
 ---
 
