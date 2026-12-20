@@ -183,6 +183,7 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Imperial Cities in 3 days: Rabat, Meknes, Volubilis and Fes in the honest order](https://telegra.ph/Imperial-Cities-Tour-from-Casablanca-2027-Rabat-Meknes-Volubilis-and-Fes-in-3-Days-by-Private-Driver---The-Honest-Order-and-Timi-12-13)
 
 - [Day trips guide site: Rabat, Marrakech, El Jadida and beyond from Casablanca, on one page](https://casablancaguidedtours.github.io/casablanca-day-trips-guide/)
+- [Rabat day-trip guide site: the capital in one private day from Casablanca](https://casablancaguidedtours.github.io/casablanca-rabat-day-trip-guide/)
 
 ## Family Tours & Honeymoon (16 guides)
 
