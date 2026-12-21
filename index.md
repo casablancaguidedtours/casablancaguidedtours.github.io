@@ -340,3 +340,8 @@ Casablanca private city
 
 - [Casablanca Jewish heritage tour guide repository: Museum of Moroccan Judaism, Beth-El Synagogue and the old Mellah](https://github.com/casablancaguidedtours/casablanca-jewish-heritage-tour-guide)
 - [Casablanca Jewish heritage tour guide site: Museum of Moroccan Judaism, Beth-El Synagogue and the old Mellah, honest half-day timing](https://casablancaguidedtours.github.io/casablanca-jewish-heritage-tour-guide/)
+
+## Added 2026-12-21 — Royal Air Maroc stopover guide (control-tower refresh)
+
+- [Royal Air Maroc stopover guide repository: private stopover tour from CMN Airport, honest connection thresholds](https://github.com/casablancaguidedtours/casablanca-royal-air-maroc-stopover-guide)
+- [Royal Air Maroc stopover guide site: private stopover tour from CMN Airport, what fits in 6, 8 and 12 hours](https://casablancaguidedtours.github.io/casablanca-royal-air-maroc-stopover-guide/)
