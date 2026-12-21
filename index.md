@@ -350,3 +350,7 @@ Casablanca private city
 
 - [Casablanca photography tour guide repository: Hassan II Mosque light, Art Deco facades and Corniche blue hour](https://github.com/casablancaguidedtours/casablanca-photography-tour-guide)
 - [Casablanca photography tour guide site: Hassan II Mosque light, Art Deco facades and Corniche blue hour with a private guide](https://casablancaguidedtours.github.io/casablanca-photography-tour-guide/)
+
+## Added 2026-12-21 — Art Deco tour guide (control-tower refresh)
+- Repo: https://github.com/casablancaguidedtours/casablanca-art-deco-tour-guide
+- Guide site: https://casablancaguidedtours.github.io/casablanca-art-deco-tour-guide/ — Casablanca Art Deco Walking Tour 2027: Mauresque downtown, Mohammed V Square and the Rialto with a private guide.
