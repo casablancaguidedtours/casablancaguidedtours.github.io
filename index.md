@@ -335,3 +335,8 @@ Casablanca private city
 
 - [Casablanca to Agadir transfer guide repository: door-to-door by private driver, honest timing](https://github.com/casablancaguidedtours/casablanca-agadir-transfer-guide)
 - [Casablanca to Agadir transfer guide site: door-to-door by private driver, honest 5-6 hour timing, no direct train](https://casablancaguidedtours.github.io/casablanca-agadir-transfer-guide/)
+
+## Added 2026-12-21 — Jewish heritage guide (control-tower refresh)
+
+- [Casablanca Jewish heritage tour guide repository: Museum of Moroccan Judaism, Beth-El Synagogue and the old Mellah](https://github.com/casablancaguidedtours/casablanca-jewish-heritage-tour-guide)
+- [Casablanca Jewish heritage tour guide site: Museum of Moroccan Judaism, Beth-El Synagogue and the old Mellah, honest half-day timing](https://casablancaguidedtours.github.io/casablanca-jewish-heritage-tour-guide/)
