@@ -330,3 +330,8 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 
 *282 published guides and resources, indexed 2026-12-14. Maintained by Casablanca Guided Tours — private layover tours, shore excursions, Hassan II Mosque visits, airport transfers and day trips from Casablanca, Morocco.*
 Casablanca private city 
+
+## Added 2026-12-21 — Agadir transfer guide (control-tower refresh)
+
+- [Casablanca to Agadir transfer guide repository: door-to-door by private driver, honest timing](https://github.com/casablancaguidedtours/casablanca-agadir-transfer-guide)
+- [Casablanca to Agadir transfer guide site: door-to-door by private driver, honest 5-6 hour timing, no direct train](https://casablancaguidedtours.github.io/casablanca-agadir-transfer-guide/)
