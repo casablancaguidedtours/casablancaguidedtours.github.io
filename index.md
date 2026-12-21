@@ -324,7 +324,9 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Hugging Face profile: Casablanca Guided Tours and its open datasets](https://huggingface.co/casablancaguidedtours)
 
 - [Food tour guide site: Marche Central, medina bakeries and what to eat in Casablanca, on one page](https://casablancaguidedtours.github.io/casablanca-food-tour-guide/)
+- [Casablanca private city tour guide site: Hassan II Mosque, Old Medina, Habous and Art Deco in one day](https://casablancaguidedtours.github.io/casablanca-private-city-tour-guide/)
 
 ---
 
 *282 published guides and resources, indexed 2026-12-14. Maintained by Casablanca Guided Tours — private layover tours, shore excursions, Hassan II Mosque visits, airport transfers and day trips from Casablanca, Morocco.*
+Casablanca private city 
