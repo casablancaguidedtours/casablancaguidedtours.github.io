@@ -345,3 +345,8 @@ Casablanca private city
 
 - [Royal Air Maroc stopover guide repository: private stopover tour from CMN Airport, honest connection thresholds](https://github.com/casablancaguidedtours/casablanca-royal-air-maroc-stopover-guide)
 - [Royal Air Maroc stopover guide site: private stopover tour from CMN Airport, what fits in 6, 8 and 12 hours](https://casablancaguidedtours.github.io/casablanca-royal-air-maroc-stopover-guide/)
+
+## Added 2026-12-21 — Photography tour guide (control-tower refresh)
+
+- [Casablanca photography tour guide repository: Hassan II Mosque light, Art Deco facades and Corniche blue hour](https://github.com/casablancaguidedtours/casablanca-photography-tour-guide)
+- [Casablanca photography tour guide site: Hassan II Mosque light, Art Deco facades and Corniche blue hour with a private guide](https://casablancaguidedtours.github.io/casablanca-photography-tour-guide/)
