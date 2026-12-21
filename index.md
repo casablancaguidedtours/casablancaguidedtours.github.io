@@ -189,6 +189,8 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Volubilis and Meknes day-trip guide site](https://casablancaguidedtours.github.io/casablanca-volubilis-meknes-day-trip-guide/)
 - [Marrakech day-trip guide site](https://casablancaguidedtours.github.io/casablanca-marrakech-day-trip-guide/)
 - [Chefchaouen day trip from Casablanca — the blue medina, Ras El Maa and the honest long-day timing](https://casablancaguidedtours.github.io/casablanca-chefchaouen-day-trip-guide/)
+- [Tangier day trip guide repository: Al Boraq, the Kasbah and the Strait of Gibraltar](https://github.com/casablancaguidedtours/casablanca-tangier-day-trip-guide)
+- [Tangier day trip guide site: Tangier by train or private driver, timed honestly](https://casablancaguidedtours.github.io/casablanca-tangier-day-trip-guide/)
 
 ## Family Tours & Honeymoon (16 guides)
 
