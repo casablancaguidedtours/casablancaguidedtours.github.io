@@ -188,6 +188,7 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Essaouira day-trip guide site](https://casablancaguidedtours.github.io/casablanca-essaouira-day-trip-guide/)
 - [Volubilis and Meknes day-trip guide site](https://casablancaguidedtours.github.io/casablanca-volubilis-meknes-day-trip-guide/)
 - [Marrakech day-trip guide site](https://casablancaguidedtours.github.io/casablanca-marrakech-day-trip-guide/)
+- [Chefchaouen day trip from Casablanca — the blue medina, Ras El Maa and the honest long-day timing](https://casablancaguidedtours.github.io/casablanca-chefchaouen-day-trip-guide/)
 
 ## Family Tours & Honeymoon (16 guides)
 
