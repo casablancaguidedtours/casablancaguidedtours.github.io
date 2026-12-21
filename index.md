@@ -191,6 +191,7 @@ Every guide, film, chart, dataset and city note published by Casablanca Guided T
 - [Chefchaouen day trip from Casablanca — the blue medina, Ras El Maa and the honest long-day timing](https://casablancaguidedtours.github.io/casablanca-chefchaouen-day-trip-guide/)
 - [Tangier day trip guide repository: Al Boraq, the Kasbah and the Strait of Gibraltar](https://github.com/casablancaguidedtours/casablanca-tangier-day-trip-guide)
 - [Tangier day trip guide site: Tangier by train or private driver, timed honestly](https://casablancaguidedtours.github.io/casablanca-tangier-day-trip-guide/)
+- [Fes day trip guide site: Fes el Bali, the tanneries and the honest long-day timing by private driver](https://casablancaguidedtours.github.io/casablanca-fes-day-trip-guide/)
 
 ## Family Tours & Honeymoon (16 guides)
 
